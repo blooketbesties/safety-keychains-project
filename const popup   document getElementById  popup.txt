@@ -1,0 +1,31 @@
+const popup = document.getElementById('popup');
+const overlay = document.getElementById('overlay');
+const popupTitle = document.getElementById('popup-title');
+const popupText = document.getElementById('popup-text');
+
+function showPopup(type) {
+  popupTitle.textContent = type;
+  switch(type) {
+    case 'Pepper Spray':
+      popupText.textContent = "Pepper spray is a compact device that emits a chemical irritant to stop an attacker temporarily. Always follow safety guidelines.";
+      break;
+    case 'Personal Alarm':
+      popupText.textContent = "Personal alarms emit a loud sound to attract attention and scare off attackers. Easy to carry and use.";
+      break;
+    case 'Stun Gun':
+      popupText.textContent = "Stun guns deliver a short electrical shock to incapacitate a threat. Use responsibly.";
+      break;
+    case 'LED Flashlight':
+      popupText.textContent = "LED flashlights provide bright light for signaling or navigating dark areas. Some models double as alarms.";
+      break;
+    default:
+      popupText.textContent = "";
+  }
+  popup.style.display = 'block';
+  overlay.style.display = 'block';
+}
+
+function closePopup() {
+  popup.style.display = 'none';
+  overlay.style.display = 'none';
+}
